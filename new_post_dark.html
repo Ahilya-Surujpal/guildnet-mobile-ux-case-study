@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Post (Dark) — GuildNet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-violet': '#7C3AED',
+        'online': '#15803D',
+        'on-online': '#FFFFFF',
+        'online-dark': '#4ADE80',
+        'hot': '#B91C1C',
+        'on-hot': '#FFFFFF',
+        'hot-dark': '#F87171',
+        'gold': '#B45309',
+        'on-gold': '#FFFFFF',
+        'gold-dark': '#FBBF24',
+        'apex-accent': '#B91C1C',
+        'apex-dark': '#F87171',
+        'valorant-accent': '#065F46',
+        'valorant-dark': '#34D399',
+        'cs2-accent': '#1D4ED8',
+        'cs2-dark': '#60A5FA',
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDE9FE',
+        'light-on-primary-container': '#4C1D95',
+        'light-secondary': '#5B21B6',
+        'light-on-secondary': '#FFFFFF',
+        'light-background': '#EEF0F8',
+        'light-on-background': '#111827',
+        'light-surface': '#EEF0F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#E5E7F2',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#A78BFA',
+        'dark-on-primary': '#0D0F18',
+        'dark-primary-container': '#2E1E59',
+        'dark-on-primary-container': '#DDD6FE',
+        'dark-secondary': '#C4B5FD',
+        'dark-on-secondary': '#0D0F18',
+        'dark-background': '#0D0F18',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0D0F18',
+        'dark-surface-container-lowest': '#090B12',
+        'dark-surface-container-low': '#121523',
+        'dark-surface-container': '#161A2B',
+        'dark-surface-container-high': '#1E2338',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#475569',
+        'dark-outline-variant': '#232840',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Space+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Header -->
+    <header class="px-page-margin py-gutter-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" aria-label="Close" class="text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[22px]">close</span>
+        </button>
+        <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Create Discussion</h1>
+      </div>
+      <button type="button" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:text-dark-primary">
+        <span data-design-text-token="label-lg">Draft</span>
+      </button>
+    </header>
+
+    <main class="px-page-margin py-gutter-xl flex-1 flex flex-col gap-gutter-lg">
+      <!-- Title -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">TITLE *</span>
+        <input type="text" placeholder="Give your discussion a title..." class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-brand-violet focus:ring-1 focus:ring-brand-violet outline-none">
+      </label>
+
+      <!-- Category -->
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">CATEGORY *</span>
+        <select class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:border-brand-violet focus:ring-1 focus:ring-brand-violet outline-none">
+          <option value="strategy" selected>Strategy</option>
+          <option value="builds">Builds</option>
+          <option value="patch-notes">Patch Notes</option>
+          <option value="highlights">Highlights</option>
+        </select>
+      </label>
+
+      <!-- Content -->
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">CONTENT *</span>
+        <textarea rows="5" placeholder="Share your thoughts with the clan..." class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-brand-violet focus:ring-1 focus:ring-brand-violet outline-none resize-none"></textarea>
+      </label>
+
+      <!-- Attach Image -->
+      <button type="button" class="w-full py-gutter-xl px-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-dashed border-light-outline-variant dark:border-dark-outline-variant flex flex-col items-center justify-center gap-1 hover:border-brand-violet transition-colors">
+        <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">image</span>
+        <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Attach Image</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">PNG, JPG up to 10MB</span>
+      </button>
+
+      <!-- Formatting Toolbar -->
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="Bold" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-brand-violet">B</button>
+        <button type="button" aria-label="Italic" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg italic text-light-on-surface dark:text-dark-on-surface hover:border-brand-violet">I</button>
+        <button type="button" aria-label="Underline" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg underline text-light-on-surface dark:text-dark-on-surface hover:border-brand-violet">U</button>
+        <button type="button" aria-label="Code block" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface hover:border-brand-violet">{}</button>
+        <button type="button" aria-label="Divider" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-brand-violet">—</button>
+      </div>
+    </main>
+
+    <!-- Footer Submit -->
+    <footer class="px-page-margin pb-gutter-xl pt-gutter-sm">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-gutter-md px-gutter-xl rounded-md bg-brand-violet text-light-on-primary font-label text-label-lg hover:opacity-90">
+        <span data-design-text-token="label-lg">Post Discussion</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>
