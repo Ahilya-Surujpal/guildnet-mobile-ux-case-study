@@ -4,7 +4,6 @@ A native Android product concept and UI/UX case study developed during my final-
 
 ![Guildnet Logo](guildnet-logo.jpeg)
 
-
 ---
 
 ## 🎯 The Problem & Opportunity
@@ -42,19 +41,19 @@ Working in a 4-member Agile team, I led **competitor research, requirements anal
 
 ---
 
-## 🎨 Mobile UI/UX Showcase (Interactive Light & Dark Mode Screens)
-> 💡 **Note:** The UI prototypes below were built as interactive HTML mockups. **Click any link in the table below to open and view the rendered screen in your browser.**
+## 🎨 Mobile UI/UX Showcase (Live Interactive Screens)
+> 💡 **Note:** Click any link in the table below to immediately view the live, rendered screen prototype in Light or Dark mode.
 
 | Screen / Feature | Light Mode Prototype | Dark Mode Prototype |
 | :--- | :---: | :---: |
-| **Authentication (Login)** | — | [Click to View Login (Dark)](https://github.io) |
-| **Home Dashboard** | [Click to View Home (Light)](https://github.io) | [Click to View Home (Dark)](https://github.io) |
-| **Squads Discovery** | [Click to View Squads (Light)](https://github.io) | [Click to View Squads (Dark)](https://github.io) |
-| **Real-Time Squad Chat** | [Click to View Chat (Light)](https://github.io) | [Click to View Chat (Dark)](https://github.io) |
-| **Clans Discussion Forum** | [Click to View Clans (Light)](https://github.io) | [Click to View Clans (Dark)](https://github.io) |
-| **Create Discussion Post** | [Click to View New Post (Light)](https://github.io) | [Click to View New Post (Dark)](https://github.io) |
-| **LoreVault Game Guides** | [Click to View LoreVault (Light)](https://github.io) | [Click to View LoreVault (Dark)](https://github.io) |
-| **Player Profile & Settings** | [Click to View Profile (Light)](https://github.io) | [Click to View Profile (Dark)](https://github.io) |
+| **Authentication (Login)** | — | [View Login (Dark)](https://github.io) |
+| **Home Dashboard** | [View Home (Light)](https://github.io) | [View Home (Dark)](https://github.io) |
+| **Squads Discovery** | [View Squads (Light)](https://github.io) | [View Squads (Dark)](https://github.io) |
+| **Real-Time Squad Chat** | [View Chat (Light)](https://github.io) | [View Chat (Dark)](https://github.io) |
+| **Clans Discussion Forum** | [View Clans (Light)](https://github.io) | [View Clans (Dark)](https://github.io) |
+| **Create Discussion Post** | [View New Post (Light)](https://github.io) | [View New Post (Dark)](https://github.io) |
+| **LoreVault Game Guides** | [View LoreVault (Light)](https://github.io) | [View LoreVault (Dark)](https://github.io) |
+| **Player Profile & Settings** | [View Profile (Light)](https://github.io) | [View Profile (Dark)](https://github.io) |
 
 ---
 
