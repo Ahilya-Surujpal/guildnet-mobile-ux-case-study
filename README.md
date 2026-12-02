@@ -2,7 +2,8 @@
 
 A native Android product concept and UI/UX case study developed during my final-year BCAD mobile development module (Team *Code Hijackers*). **Guildnet ("Where Gamers Unite")** solves platform fragmentation for gamers by combining real-time squad chat, structured community forums, and community-driven game wikis into a single mobile ecosystem.
 
-![Guildnet Logo](guildnet-logo.png)
+![Guildnet Logo](guildnet-logo.jpeg)
+
 
 ---
 
